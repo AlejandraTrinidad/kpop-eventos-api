@@ -1,18 +1,56 @@
 [
   {
-    "id": 1,
-    "grupo": "AESPA",
-    "titulo": "LIVE TOUR – SYNK : COMPLæXITY",
+    "id": 101,
+    "titulo": "IVE Showcase & Fansong Meetup",
+    "grupo": "IVE",
     "ciudad": "Barcelona",
-    "recinto": "Palau Sant Jordi",
-    "fecha": "2027-01-31"
+    "fecha": "2027-01-18",
+    "latitud": 41.3879,
+    "longitud": 2.1699
   },
   {
-    "id": 2,
+    "id": 102,
+    "titulo": "LE SSERAFIM Random Dance & Photocard Trade",
     "grupo": "LE SSERAFIM",
-    "titulo": "Fan Concert",
     "ciudad": "Barcelona",
-    "recinto": "Sant Jordi Club",
-    "fecha": "2026-11-02"
+    "fecha": "2027-01-25",
+    "latitud": 41.3755,
+    "longitud": 2.1490
+  },
+  {
+    "id": 103,
+    "titulo": "TWICE Listening Party & Cupsleeve Event",
+    "grupo": "TWICE",
+    "ciudad": "Barcelona",
+    "fecha": "2027-02-02",
+    "latitud": 41.3917,
+    "longitud": 2.1649
+  },
+  {
+    "id": 104,
+    "titulo": "aespa Visual & Dance Cover Session",
+    "grupo": "aespa",
+    "ciudad": "Barcelona",
+    "fecha": "2027-02-14",
+    "latitud": 41.4036,
+    "longitud": 2.1744
+  },
+  {
+    "id": 105,
+    "titulo": "NewJeans Brunch & K-Pop Quiz",
+    "grupo": "NewJeans",
+    "ciudad": "Barcelona",
+    "fecha": "2027-02-21",
+    "latitud": 41.3851,
+    "longitud": 2.1734
+  },
+  {
+    "id": 106,
+    "titulo": "I-DLE Night & Merch Swap",
+    "grupo": "  I-DLE",
+    "ciudad": "Barcelona",
+    "fecha": "2027-03-01",
+    "latitud": 41.3984,
+    "longitud": 2.1610
   }
 ]
