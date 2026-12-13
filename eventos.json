@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "grupo": "AESPA",
+    "titulo": "LIVE TOUR – SYNK : COMPLæXITY",
+    "ciudad": "Barcelona",
+    "recinto": "Palau Sant Jordi",
+    "fecha": "2027-01-31"
+  },
+  {
+    "id": 2,
+    "grupo": "LE SSERAFIM",
+    "titulo": "Fan Concert",
+    "ciudad": "Barcelona",
+    "recinto": "Sant Jordi Club",
+    "fecha": "2026-11-02"
+  }
+]
